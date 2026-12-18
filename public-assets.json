@@ -1,0 +1,74 @@
+[
+  {
+    "path": "events/ai-week-2026/conversations.jpg",
+    "sha256": "133e7d62f34645eda9b2b0f7ede549105d6960ed5e2cfc2bf393420423144ef0"
+  },
+  {
+    "path": "events/ai-week-2026/moderating.jpg",
+    "sha256": "3fa54edfdae15e7d00d4c83c828547127524a8a30af45909c6d3f3794a85781d"
+  },
+  {
+    "path": "events/ai-week-2026/speaking.jpg",
+    "sha256": "ae39af1c78b8c0f34182ba57774983331b58d7373cc08226da68fb221411f6f9"
+  },
+  {
+    "path": "favicon.svg",
+    "sha256": "2df89e5ac101b535c4fad1e2bb3e95d02b9a8e3e2203afbab264fe49f7b26bd5"
+  },
+  {
+    "path": "images/profile.jpg",
+    "sha256": "79316a7fd4b2b29780364fd321ac0820a677cc109476c64a345c751777ba51f4"
+  },
+  {
+    "path": "learning/claude-code-course.png",
+    "sha256": "102781b04d6fe34cfaf64d7afd210ea94e90f593095529a27b32424b719cad7d"
+  },
+  {
+    "path": "learning/n8n-cv-email.jpg",
+    "sha256": "a8ec4a15198a5cbb0761f933d9e75e8e7c7bf0ab6743ea589eda633d919e6c81"
+  },
+  {
+    "path": "learning/n8n-telegram-instagram.png",
+    "sha256": "690a6f126899881747a65f0f6db6ccb1c66369913fdc7d19745229822dfc2b6f"
+  },
+  {
+    "path": "projects/badge.svg",
+    "sha256": "316b34ba71f274baa3c1e0a652e5787bf34854aef08f51399fdd7a490372ecfd"
+  },
+  {
+    "path": "projects/cost.svg",
+    "sha256": "f2cea84bc3af585f820f3ebc3310c381336f66151ea6397579623c186f61498e"
+  },
+  {
+    "path": "projects/drawing.svg",
+    "sha256": "35d7506399e8e24ac0bf6a11a2b9011232469465dc12486a3613b384f3470d40"
+  },
+  {
+    "path": "projects/nvh.svg",
+    "sha256": "7d88e1fcf4a59fc561da1beeacbaad373eef05b3493e7de83c4789819d2ed83d"
+  },
+  {
+    "path": "projects/rag.svg",
+    "sha256": "d230fdd48023b4f706cd069dac3fbf197516e1f9acc12c0f7b992f7966fc4a02"
+  },
+  {
+    "path": "projects/vision.svg",
+    "sha256": "322574dda33209db2b4baec6c4e329a47c7ccb87fc69c90f08129aef7aac816b"
+  },
+  {
+    "path": "robots.txt",
+    "sha256": "a3d27b3ca5ce32341fa9f96f01169b521b1657c05d1860c45d1e53a6258e9e8b"
+  },
+  {
+    "path": "talks/eniac-voices-poster.jpg",
+    "sha256": "40f44a6b05691b16c0806c6faba37645de058ea249bc0369719d07b211d904c0"
+  },
+  {
+    "path": "talks/eniac-voices-story-poster.jpg",
+    "sha256": "2aa98968b1ef65d131c7b241a5cef590b74f4edc2dafcfeaa1aab9940c57130a"
+  },
+  {
+    "path": "talks/eniac-voices-story.mp4",
+    "sha256": "a59957cdfe9124265d7ab0c54e644a469365ef0f6ca57ffc55ecdc4182a23d88"
+  }
+]

@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.vercel
+.env
+.env.*
+!.env.example
+.npm-cache/
+output/
+tmp/
+
+# Keep legacy archives and local provenance out of future source additions.
+/assets/
+/projects/
+/CONTENT-SOURCES.md
+/STAGING.md
+/VIDEO-CONTENT.md
+/public/favicon.ico
+/public/placeholder.svg
+/public/images/profile.png
+/public/projects/mobile.png
+/public/projects/portfolio.png
+/public/projects/web.png
+/private/
