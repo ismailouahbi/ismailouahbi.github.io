@@ -1,0 +1,32 @@
+export const learningResources = [
+  {
+    id: "claude-code",
+    title: "Build with Claude Code",
+    tag: "Course preview",
+    description: "AI-assisted development for the Data Maroc learning community.",
+    image: "/learning/claude-code-course.png",
+    imageAlt: "Ismail Ouahbi beside the Data Maroc Claude Code course preview artwork",
+    url: "https://www.skool.com/data-maroc-community-1431/about",
+    action: "Explore the community",
+  },
+  {
+    id: "cv-email",
+    title: "An AI Agent for Job Applications",
+    tag: "n8n · AI agents",
+    description: "A practical CV-to-email automation workflow, built with n8n.",
+    image: "/learning/n8n-cv-email.jpg",
+    imageAlt: "Data Maroc tutorial thumbnail showing Ismail and an n8n CV-to-email agent workflow",
+    url: "https://www.youtube.com/watch?v=Q8myWm_K9Lc",
+    action: "Watch the workflow",
+  },
+  {
+    id: "telegram-instagram",
+    title: "From Telegram to Instagram",
+    tag: "n8n · Content automation",
+    description: "Connect a Telegram bot with AI content creation and publishing.",
+    image: "/learning/n8n-telegram-instagram.png",
+    imageAlt: "Data Maroc tutorial thumbnail showing a Telegram bot and n8n Instagram publishing workflow",
+    url: "https://www.youtube.com/watch?v=KCQF8GqLd6I",
+    action: "Watch the workflow",
+  },
+];

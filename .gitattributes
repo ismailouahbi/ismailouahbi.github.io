@@ -1,0 +1,2 @@
+# Reviewed assets must retain the exact bytes recorded in public-assets.json.
+/public/** -text

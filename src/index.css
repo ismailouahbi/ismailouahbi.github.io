@@ -1,0 +1,328 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* GitHub Dark Theme Design System */
+
+@layer base {
+  :root {
+    /* GitHub Dark Theme Colors */
+    --background: 220 13% 9%;
+    --foreground: 220 9% 89%;
+
+    --card: 220 13% 11%;
+    --card-foreground: 220 9% 89%;
+
+    --popover: 220 13% 11%;
+    --popover-foreground: 220 9% 89%;
+
+    --primary: 217 91% 60%;
+    --primary-foreground: 220 13% 9%;
+
+    --secondary: 220 13% 15%;
+    --secondary-foreground: 220 9% 89%;
+
+    --muted: 220 13% 15%;
+    --muted-foreground: 220 9% 60%;
+
+    --accent: 217 91% 60%;
+    --accent-foreground: 220 13% 9%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 220 9% 89%;
+
+    --border: 220 13% 15%;
+    --input: 220 13% 15%;
+    --ring: 217 91% 60%;
+
+    --radius: 0.75rem;
+
+    /* GitHub Theme Specific Colors */
+    --github-success: 137 92% 49%;
+    --github-warning: 35 84% 62%;
+    --github-danger: 0 84% 60%;
+    --github-info: 217 91% 60%;
+
+    /* Custom Design Tokens */
+    --text-primary: 220 9% 89%;
+    --text-secondary: 220 9% 70%;
+    --text-muted: 220 9% 50%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(217 91% 60%) 0%, hsl(270 91% 65%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(220 13% 15%) 0%, hsl(220 13% 11%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(220 13% 9%) 0%, hsl(217 91% 15%) 100%);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(220 13% 9% / 0.5);
+    --shadow-md: 0 4px 6px -1px hsl(220 13% 9% / 0.5);
+    --shadow-lg: 0 10px 15px -3px hsl(220 13% 9% / 0.5);
+    --shadow-xl: 0 20px 25px -5px hsl(220 13% 9% / 0.5);
+    --shadow-glow: 0 0 20px hsl(217 91% 60% / 0.3);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Hero Gradient Background */
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+
+  /* Primary Gradient */
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  /* Secondary Gradient */
+  .gradient-secondary {
+    background: var(--gradient-secondary);
+  }
+
+  /* Glow Effect */
+  .glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  /* Smooth Transitions */
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  /* Bounce Transitions */
+  .transition-bounce {
+    transition: var(--transition-bounce);
+  }
+
+  /* Hover Effects */
+  .hover-lift {
+    @apply transition-smooth;
+  }
+
+  .hover-lift:hover {
+    @apply -translate-y-1;
+    box-shadow: var(--shadow-xl);
+  }
+
+  /* Text Gradient */
+  .text-gradient {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Icon Hover Effect */
+  .icon-hover {
+    @apply transition-smooth hover:scale-110 hover:text-primary;
+  }
+
+  /* Service Card Animation */
+  .service-card {
+    @apply transition-smooth hover-lift border border-border bg-card;
+    background: var(--gradient-secondary);
+  }
+
+  .service-card:hover {
+    border-color: hsl(var(--primary));
+    box-shadow: var(--shadow-glow);
+  }
+}
+
+@layer utilities {
+  /* Custom Text Colors */
+  .text-primary-custom {
+    color: hsl(var(--text-primary));
+  }
+
+  .text-secondary-custom {
+    color: hsl(var(--text-secondary));
+  }
+
+  .text-muted-custom {
+    color: hsl(var(--text-muted));
+  }
+
+  /* GitHub Theme Colors */
+  .text-github-success {
+    color: hsl(var(--github-success));
+  }
+
+  .text-github-warning {
+    color: hsl(var(--github-warning));
+  }
+
+  .text-github-danger {
+    color: hsl(var(--github-danger));
+  }
+
+  .text-github-info {
+    color: hsl(var(--github-info));
+  }
+
+  /* Background GitHub Colors */
+  .bg-github-success {
+    background-color: hsl(var(--github-success));
+  }
+
+  .bg-github-warning {
+    background-color: hsl(var(--github-warning));
+  }
+
+  .bg-github-danger {
+    background-color: hsl(var(--github-danger));
+  }
+
+  .bg-github-info {
+    background-color: hsl(var(--github-info));
+  }
+}section[id] { scroll-margin-top: 90px; }
+:focus-visible { outline: 2px solid hsl(var(--primary)); outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
+.skip-link { position: fixed; top: -100px; left: 1rem; z-index: 100; background: #3b82f6; color: #101318; padding: 0.75rem 1rem; border-radius: 0.5rem; }
+.skip-link:focus { top: 0.5rem; }
+
+/* Motion stays decorative; content and controls work with reduced motion. */
+.reading-progress { position: fixed; inset: 0 0 auto; height: 3px; z-index: 60; transform-origin: left; background: var(--gradient-primary); pointer-events: none; }
+.back-to-top { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 35; width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid #466088; border-radius: 50%; background: #182234; color: #c9dcff; box-shadow: 0 4px 24px #0005; }
+.back-to-top:hover { background: #243653; }
+.hero-atmosphere { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.hero-atmosphere > span { position: absolute; width: 440px; height: 440px; border-radius: 50%; background: radial-gradient(circle, #3b82f622, transparent 68%); top: -140px; left: -80px; animation: ambient-drift 18s ease-in-out infinite alternate; }
+.hero-atmosphere > span:nth-child(2) { background: radial-gradient(circle, #a855f71c, transparent 68%); top: auto; left: auto; right: -120px; bottom: -140px; animation-delay: -8s; }
+.hero-grid { position: absolute; inset: 0; background-image: linear-gradient(#7c9fc006 1px,transparent 1px), linear-gradient(90deg,#7c9fc006 1px,transparent 1px); background-size: 64px 64px; mask-image: radial-gradient(ellipse at center,black,transparent 75%); }
+.hero-name { background-size: 180% 100%; animation: gradient-sweep 8s ease-in-out 3; }
+.button-shine { position: relative; overflow: hidden; }
+.button-shine::after { content: ""; position: absolute; inset: -50%; background: linear-gradient(110deg, transparent 40%, #ffffff28 50%,transparent 60%); transform: translateX(-85%); transition: transform .7s ease; pointer-events: none; }
+.button-shine:hover::after, .button-shine:focus-visible::after { transform: translateX(85%); }
+.scroll-cue svg { animation: scroll-hint 2s ease-in-out 3; }
+.nav-link { position: relative; transition: color .25s ease; }
+.nav-link::after { content: ""; position: absolute; bottom: -4px; left: 0; right: 0; height: 2px; border-radius: 2px; background: var(--gradient-primary); transform: scaleX(0); transform-origin: left; transition: transform .25s ease; }
+.nav-link:hover, .nav-link[aria-current] { color: #83acff; }
+.nav-link:hover::after, .nav-link[aria-current]::after { transform: scaleX(1); }
+.mobile-menu-open { animation: menu-in .22s ease-out; }
+.section-eyebrow { color: #82acff; font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; margin-bottom: .8rem; }
+.project-filter { border: 1px solid #ffffff18; padding: .65rem 1rem; border-radius: 999px; color: #b7bfca; font-size: .85rem; transition: color .2s, border-color .2s, background .2s; }
+.project-filter:hover { border-color: #669aff80; color: #e2eaff; }
+.project-filter.is-selected { background: #3b82f61c; border-color: #659aff90; color: #9abeff; }
+.tech-pill { display: inline-flex; padding: .3rem .7rem; background: #3b82f614; color: #90b5ff; border: 1px solid #3b82f61c; border-radius: 999px; font-size: .72rem; transition: background .2s, border-color .2s; }
+.tech-pill:hover { background: #3b82f62a; border-color: #3b82f660; }
+.service-card { transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease; }
+.service-card:focus-within { border-color: #648df0; }
+.project-card:hover { transform: translateY(-6px); }
+#skills .service-card:hover svg { transform: translateY(-3px) rotate(-5deg); }
+#skills .service-card svg { transition: transform .3s ease; }
+#about img { transition: transform .6s ease; }
+#about .service-card:hover img { transform: scale(1.08); }
+@keyframes ambient-drift { to { transform: translate(100px,70px); } }
+@keyframes gradient-sweep { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+@keyframes scroll-hint { 50% { transform: translateY(6px); } }
+@keyframes menu-in { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  html { scroll-behavior: auto !important; }
+  .service-card:hover, .project-card:hover, #about .service-card:hover img, #skills .service-card:hover svg { transform: none !important; }
+}
+
+
+/* Talks: full sessions and lighter, source-linked event highlights. */
+.talks-section { background: #10151f; border-block: 1px solid #ffffff09; }
+.talks-glow { pointer-events: none; position: absolute; inset: 0; background: radial-gradient(ellipse at 15% 0%, #355b9417, transparent 45%), radial-gradient(ellipse at 100% 80%, #9553c410, transparent 45%); }
+.talks-platform-label { display: inline-flex; align-items: center; gap: .5rem; border: 1px solid #ffffff15; border-radius: 999px; padding: .45rem .8rem; font-size: .75rem; color: #b4c0d4; }
+.talk-poster { width: 100%; display: block; position: relative; aspect-ratio: 16/9; overflow: hidden; background: #17243a; text-align: left; }
+.talk-poster-shade { position: absolute; inset: 0; background: linear-gradient(0deg, #080e1be6, transparent 65%); transition: background .3s ease; }
+.talk-play { position: absolute; inset: 0; margin: auto; width: 54px; height: 54px; border: 1px solid #ffffff75; border-radius: 50%; background: #0d172e9e; backdrop-filter: blur(8px); display: grid; place-items: center; color: white; transition: transform .3s, background .3s; }
+.talk-poster:hover .talk-play, .talk-poster:focus-visible .talk-play { transform: scale(1.1); background: #4979f0; }
+.talk-duration { position: absolute; right: .8rem; bottom: .8rem; padding: .25rem .45rem; background: #070c17da; border: 1px solid #ffffff18; border-radius: .3rem; color: #e0e7f4; font: 11px ui-monospace,monospace; display: flex; align-items: center; gap: .3rem; }
+.talk-poster-platform { position: absolute; left: .8rem; bottom: .9rem; color: white; display: flex; align-items: center; gap: .4rem; font-size: .7rem; }
+.talk-watch-button { display: inline-flex; align-items: center; gap: .5rem; color: #97baff; font-weight: 600; padding-block: .4rem; }
+.talk-watch-button:hover { color: #c6d9ff; }
+.event-reel { min-width: 0; position: relative; display: flex; flex-direction: column; min-height: 390px; border-radius: 1rem; border: 1px solid #7494cb30; padding: 1.25rem; overflow: hidden; background: linear-gradient(155deg,#182844,#111928 65%); transition: border-color .3s, transform .3s, box-shadow .3s; }
+.event-reel-1 { background: linear-gradient(155deg,#283056,#171b30 65%); }
+.event-reel-2 { background: linear-gradient(155deg,#30244a,#1b182b 65%); }
+.event-reel-3 { background: linear-gradient(155deg,#1b3544,#101f2b 65%); }
+.event-reel:hover, .event-reel:focus-visible { transform: translateY(-5px); border-color: #809cfab3; box-shadow: 0 12px 30px #0003; }
+.event-reel-top { display: flex; gap: .5rem; align-items: center; position: relative; color: #b5c6e8; font-size: .65rem; letter-spacing: .05em; text-transform: uppercase; }
+.event-reel-art { position: relative; height: 150px; display: grid; place-items: center; color: #8cb4ff; }
+.reel-orbit { position: absolute; width: 130px; height: 130px; border: 1px solid #9cbcff20; border-radius: 50%; transform: rotate(-30deg); transition: transform .7s; }
+.reel-orbit-inner { width: 95px; height: 95px; border-style: dashed; border-color: #9cbcff35; }
+.event-reel:hover .reel-orbit { transform: rotate(40deg) scale(1.08); }
+.event-reel:hover .reel-orbit-inner { transform: rotate(-50deg); }
+.reel-index { position: absolute; right: 0; bottom: 0; font: 600 64px ui-monospace,monospace; color: #c0d1f50c; line-height: 1; }
+.event-reel-link { display: flex; align-items: center; gap: .5rem; color: #a9c4ff; font-size: .75rem; }
+.talk-player-dialog { width: calc(100% - 2rem); max-width: 1000px; max-height: 90vh; overflow-y: auto; }
+.talk-story-dialog { max-width: 28rem; }
+.talk-player-frame { width: 100%; aspect-ratio: 16 / 9; min-height: 200px; display: block; border: 0; }
+@media (max-width: 639px) { .event-reel { min-height: 330px; } .event-reel-art { height: 125px; } }
+@media (prefers-reduced-motion: reduce) { .event-reel:hover, .event-reel:hover .reel-orbit, .event-reel:hover .reel-orbit-inner, .talk-poster:hover .talk-play { transform: none; } }
